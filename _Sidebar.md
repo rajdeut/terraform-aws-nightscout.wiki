@@ -1,12 +1,12 @@
 - [Home](https://github.com/rajdeut/terraform-aws-nightscout/wiki/)
 - [Setup guide](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide)
-  1. Create AWS user
-  2. Clone this repo
-  3. Install Terraform
-  4. Prepare your Nightscout (cgm-remote-monitor) repo
-  5. Configure AWS on your computer
-  6. Build the infrastructure
-  7. Configure Nightscout in AWS
-  8. Connect GitHub to AWS
-  9. Start pipeline
+  1. [Signup & setup AWS](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide---Signup-&-setup-AWS)
+  2. [Clone this repo](https://github.com/rajdeut/terraform-aws-nightscout/wiki/)
+  3. [Install Terraform](https://github.com/rajdeut/terraform-aws-nightscout/wiki/)
+  4. [Prepare your Nightscout (cgm-remote-monitor) repo](https://github.com/rajdeut/terraform-aws-nightscout/wiki/)
+  5. [Configure AWS on your computer](https://github.com/rajdeut/terraform-aws-nightscout/wiki/)
+  6. [Build the infrastructure](https://github.com/rajdeut/terraform-aws-nightscout/wiki/)
+  7. [Configure Nightscout in AWS](https://github.com/rajdeut/terraform-aws-nightscout/wiki/)
+  8. [Connect GitHub to AWS](https://github.com/rajdeut/terraform-aws-nightscout/wiki/)
+  9. [Start pipeline](https://github.com/rajdeut/terraform-aws-nightscout/wiki/)
 - [FAQ](https://github.com/rajdeut/terraform-aws-nightscout/wiki/FAQ)
