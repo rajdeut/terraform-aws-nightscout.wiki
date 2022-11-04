@@ -1,7 +1,7 @@
 1. Open a new terminal/shell
 	- macOS - Terminal (in Applications/Utilities)
 	- Linux - I doubt you're reading this you already know what you're doing
-	- Windows - Command Prompt? ¯\_(ツ)_/¯ 
+	- Windows - Command Prompt? ¯\\_(ツ)_/¯ 
 2. Change into the folder where you have downloaded/cloned the Nightscout Infrastructure repo into
    eg. `cd ~/Documents/terraform-aws-nightscout`
 3. Create an SSH key pair for the new server
