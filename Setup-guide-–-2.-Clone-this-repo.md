@@ -13,5 +13,5 @@ Alternatively these instructions are for installing GitHub Desktop and cloning t
    To edit the files, you'll need a program like [Visual Studio Code](https://code.visualstudio.com/download). Please install that (or similar, like Notepad++) before continuing.
 
 ##
-[< Prev Step](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-–--Signup-&-setup-AWS) |
-[Next Step - Install Terraform >](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-–--Intstall-Terraform)
+[< Prev Step](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-1.-Signup-&-setup-AWS) |
+[Next Step - Install Terraform >](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-3.-Install-Terraform)
