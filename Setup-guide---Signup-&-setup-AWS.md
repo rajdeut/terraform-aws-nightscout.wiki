@@ -1,0 +1,16 @@
+## Sign up for AWS
+1. Sign up for an AWS account [here](https://aws.amazon.com).
+	- If you use google suggest using email like name+nightscout-2022@gmail.com
+	- Note you will have to enter in credit card details.
+
+
+## Create an AWS user to user with Terraform
+> Note: Yes we should be creating a new user and not using the "root" one. If you know what you're doing feel free to do that, but this is the  simplest way.
+
+
+1. Open the [AWS Console](https://console.aws.amazon.com) and go to the "*IAM*" service.
+	- You'll see notice about setting up MFA, I advise you do this.
+2. Go to "*Access Management*" - menu on left-hand side
+3. Open "Access keys (access key ID and secret access key)"
+4. Create a new Access Key and either download the file or copy & paste the ID & Secret somewhere safe. 
+   *After you close this Secret will no longer be viewable and if you forget you'll have to create a new Access Key and delete the old one*
