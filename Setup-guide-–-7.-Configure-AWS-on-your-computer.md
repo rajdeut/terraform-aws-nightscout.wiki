@@ -14,11 +14,13 @@ When creating a new configuration option, make sure that it starts with `/nights
 eg. `/nightscout/BG_HIGH`
 
 The following is an example of what the page should look like:
-Name: `/nightscout/BG_HIGH`
-Tier: `Standard`
-Type: `String`
-Data type: `text`
-Value: `200`
+```
+Name: /nightscout/BG_HIGH
+Tier: Standard
+Type: String
+Data type: text
+Value: 200
+```
 
 ##
 [< Prev Step](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-–--Clone-this-repo) |
