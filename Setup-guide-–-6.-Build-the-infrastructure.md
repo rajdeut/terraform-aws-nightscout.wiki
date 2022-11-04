@@ -28,5 +28,5 @@
    eg. `nightscount_url = "http://3.27.3.2"`
 
 ##
-[< Prev Step](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-–--Clone-this-repo) |
-[Next Step - Configure Nightscout in AWS >](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide----Prepare-your-Nightscout-(cgm-remote-monitor)-repo)
+[< Prev Step](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-5.-Configure-AWS-on-your-computer) |
+[Next Step - Configure Nightscout in AWS >](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-7.-Configure-Nightscout-in-AWS)
