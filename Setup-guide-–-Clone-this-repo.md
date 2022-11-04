@@ -12,6 +12,6 @@ Alternatively these instructions are for installing GitHub Desktop and cloning t
 6. After cloning is complete you'll see a window stating "No local changes", this means the process has completed and you're ready to setup the files to deploy Nightscout.
    To edit the files, you'll need a program like [Visual Studio Code](https://code.visualstudio.com/download). Please install that (or similar, like Notepad++) before continuing.
 
----
+##
 [< Prev Step](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-–--Signup-&-setup-AWS) |
 [Next Step - Install Terraform >](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-–--Intstall-Terraform)
