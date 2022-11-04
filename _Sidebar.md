@@ -1,4 +1,5 @@
-
+- [Home](https://github.com/rajdeut/terraform-aws-nightscout/wiki)
+- [Setup guide](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide)
   1. [Signup & setup AWS](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-1.-Signup-&-setup-AWS)
   2. [Clone this repo](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-2.-Clone-this-repo)
   3. [Install Terraform](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-3.-Install-Terraform)
