@@ -29,3 +29,7 @@ hooks:
 ```
 
 5. Ensure "*Commit directly to the main/master branch*" is selected and then click "*Commit new file*"
+
+##
+[< Prev Step](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-–--Clone-this-repo) |
+[Next Step - Configure AWS on your computer >](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide----Prepare-your-Nightscout-(cgm-remote-monitor)-repo)
