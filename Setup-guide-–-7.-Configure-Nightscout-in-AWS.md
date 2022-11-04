@@ -23,5 +23,5 @@ Value: 200
 ```
 
 ##
-[< Prev Step](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-–--Clone-this-repo) |
-[Next Step - Connect GitHub to AWS >](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide----Prepare-your-Nightscout-(cgm-remote-monitor)-repo)
+[< Prev Step](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-6.-Build-the-infrastructure) |
+[Next Step - Connect GitHub to AWS >](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-8.-Connect-GitHub-to-AWS)
