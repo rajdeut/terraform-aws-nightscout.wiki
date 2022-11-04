@@ -16,4 +16,4 @@
    *After you close this Secret will no longer be viewable and if you forget you'll have to create a new Access Key and delete the old one*
 
 ##
-[Next Step - Clone this repo >](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide---Clone-this-repo)
+[Next Step - Clone this repo >](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-2.-Clone-this-rep)
