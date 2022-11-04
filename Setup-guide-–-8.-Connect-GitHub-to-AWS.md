@@ -9,5 +9,5 @@ Now that Nightscout is configured we need to connect it to GitHub to pull your u
 7. The popup should now close and the status of the connection changed to "Available".
 
 ##
-[< Prev Step](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-–--Clone-this-repo) |
-[Next Step - Start pipeline >](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide----Prepare-your-Nightscout-(cgm-remote-monitor)-repo)
+[< Prev Step](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-7.-Configure-Nightscout-in-AWS) |
+[Next Step - Start pipeline >](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-9.-Start-pipeline)
