@@ -8,5 +8,5 @@
 	   eg. `us-east-1` or `eu-west-1`
 
 ##
-[< Prev Step](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-–--Clone-this-repo) |
-[Next Step - Build the infrastructure >](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide----Prepare-your-Nightscout-(cgm-remote-monitor)-repo)
+[< Prev Step](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-4.-Prepare-your-Nightscout-(cgm-remote-monitor)-repo) |
+[Next Step - Build the infrastructure >](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-6.-Build-the-infrastructure)
