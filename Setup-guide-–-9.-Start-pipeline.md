@@ -11,4 +11,4 @@ eg. `http://3.27.3.2`
 In the future when you update your Nightscout repo with a new version it will automatically be deployed onto the server and you will not have to do this step manually again. This mimics the Heroku functionality and if you need instructions on how to apply the latest Nightscout update please visit the [official documentation here](https://nightscout.github.io/update/update/).
 
 ##
-[< Prev Step](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-–--Clone-this-repo)
+[< Prev Step](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-8.-Connect-GitHub-to-AWS)
