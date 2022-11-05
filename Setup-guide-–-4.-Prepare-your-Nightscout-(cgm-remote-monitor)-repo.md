@@ -15,14 +15,14 @@ file_exists_behavior: OVERWRITE
 hooks:
   AfterInstall:
     - location: ../../../../scripts/after_install.sh
-      timeout: 30000
-      runas: root
+      timeout: 3000
+      runas: root
   ApplicationStart:
-    - location: ../../../../scripts/app_start.sh
+    - location: ../../../../scripts/app_start.sh
       timeout: 300
       runas: root
   ApplicationStop:
-    - location: ../../../../scripts/app_stop.sh
+    - location: ../../../../scripts/app_stop.sh
       timeout: 300
       runas: root   
 ```
