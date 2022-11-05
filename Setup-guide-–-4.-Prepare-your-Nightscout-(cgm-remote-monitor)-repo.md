@@ -8,13 +8,12 @@
 version: 0.0
 os: linux
 files:
-    - source: /
-      destination: /srv/cgm-remote-monitor
-      overwrite: true
-
+  - source: /
+    destination: /srv/cgm-remote-monitor
+    overwrite: true
 file_exists_behavior: OVERWRITE
 hooks:
-    AfterInstall:
+  AfterInstall:
         - location: ../../../../scripts/after_install.sh
           timeout: 30000
           runas: root
