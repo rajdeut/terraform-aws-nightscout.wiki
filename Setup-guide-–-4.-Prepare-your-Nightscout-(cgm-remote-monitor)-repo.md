@@ -16,7 +16,7 @@ file_exists_behavior: OVERWRITE
 hooks:
     AfterInstall:
         - location: ../../../../scripts/after_install.sh
-          timeout: 3000
+          timeout: 30000
           runas: root
     ApplicationStart:
         - location: ../../../../scripts/app_start.sh
