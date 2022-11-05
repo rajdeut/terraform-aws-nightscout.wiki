@@ -1,6 +1,7 @@
 ## Sign up for AWS
 1. Sign up for an AWS account [here](https://aws.amazon.com).
-	- If you use google suggest using email like name+nightscout-2022@gmail.com
+	- If you have a gmail account, I'd use that but append something like `+nightscout-2022` to it. It'll automatically come into your inbox, but help you identify who's sending it to you in the future.  
+eg. name+nightscout-2022@gmail.com
 	- Note you will have to enter in credit card details.
 
 
