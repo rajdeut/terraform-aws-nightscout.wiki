@@ -16,5 +16,12 @@ eg. name+nightscout-2022@gmail.com
 4. Create a new Access Key and either download the file or copy & paste the ID & Secret somewhere safe. 
    *After you close this Secret will no longer be viewable and if you forget you'll have to create a new Access Key and delete the old one*
 
+
+## Install the AWS CLI
+You will likely have this installed if you're an experienced AWS user and can skip this step.
+1. Visit the [AWS CLI Installer website](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
+2. Follow the instructions relevant to your operating system, Mac, Windows or Linux.
+
+
 ##
 [Next Step - Clone this repo >](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-2.-Clone-this-repo)
