@@ -1,3 +1,5 @@
+### [Click here to watch a video of this step](https://youtu.be/cXdbYfG01jU?t=731)
+
 Detailed instructions on how to install Terraform can be found on their website here: [https://developer.hashicorp.com/terraform/tutorials/aws-get-started/install-cli](https://developer.hashicorp.com/terraform/tutorials/aws-get-started/install-cli)
 
 ##
