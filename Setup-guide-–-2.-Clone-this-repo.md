@@ -1,3 +1,5 @@
+### [Click here to watch a video of this step](https://youtu.be/cXdbYfG01jU?t=617)
+
 If you've already familiar with git or use a Git GUI like Tower or GitHub Desktop you'll know what you're doing. Clone the [Nightscout Infrastructure repo](https://github.com/rajdeut/terraform-aws-nightscout) into the local location of your choice.
 
 Alternatively these instructions are for installing GitHub Desktop and cloning the repo and intended for new comers.
