@@ -1,3 +1,5 @@
+### [Click here to watch a video of this step](https://youtu.be/cXdbYfG01jU?t=2090)
+
 Now that Nightscout is configured we need to connect it to GitHub to pull your updated Nightscout code onto the server.
 1. Open the [AWS Console](https://console.aws.amazon.com) and go to the *CodePipeline* service.
 2. Click on *Settings* in the left hand navigation and select *Connections*.
