@@ -1,3 +1,5 @@
+### [Click here to watch a video of this step](https://youtu.be/cXdbYfG01jU?t=144)
+
 ## Sign up for AWS
 1. Sign up for an AWS account [here](https://aws.amazon.com).
 	- If you have a gmail account, I'd use that but append something like `+nightscout-2022` to it. It'll automatically come into your inbox, but help you identify who's sending it to you in the future.  
