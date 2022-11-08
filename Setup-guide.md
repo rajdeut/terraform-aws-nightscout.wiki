@@ -1,4 +1,6 @@
-A full guide on how to use this Terraform project to deploy a series of services on AWS that run Nightscout in the most intuitive way for all users regardless of their technical knowledge.
+A full guide on how to use this Terraform project to deploy a series of services on AWS that run Nightscout in the most intuitive way for all users regardless of their technical knowledge. 
+
+A [video walkthrough](https://www.youtube.com/watch?v=cXdbYfG01jU) of all of the steps is available to follow along with [here](https://www.youtube.com/watch?v=cXdbYfG01jU).
 
 [**Click here to get started!**](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide-%E2%80%93-1.-Signup-&-setup-AWS)
 
