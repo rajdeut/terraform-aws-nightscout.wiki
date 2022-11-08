@@ -1,3 +1,5 @@
+### [Click here to watch a video of this step](https://youtu.be/cXdbYfG01jU?t=850)
+
 1. Fork the `cgm-remote-monitor` repo into your own account as per these [instructions](https://nightscout.github.io/nightscout/github/#fork-the-nightscout-project) on the official Nightscout website. 
    >If you had Nightscout running on Heroku previously, it's likely you've already done this and can skip this step.
 2. Go to your forked repo in your browser (eg. `https://github.com/rajdeut/cgm-remote-monitor`)
