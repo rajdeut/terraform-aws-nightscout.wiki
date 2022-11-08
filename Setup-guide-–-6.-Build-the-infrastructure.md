@@ -1,3 +1,5 @@
+### [Click here to watch a video of this step](https://youtu.be/cXdbYfG01jU?t=1290)
+
 1. Open a new terminal/shell
 	- macOS - Terminal (in Applications/Utilities)
 	- Linux - I doubt you're reading this you already know what you're doing
