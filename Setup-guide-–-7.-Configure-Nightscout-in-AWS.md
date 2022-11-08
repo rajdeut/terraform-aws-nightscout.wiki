@@ -1,3 +1,5 @@
+### [Click here to watch a video of this step](https://youtu.be/cXdbYfG01jU?t=1699)
+
 Now that the infrastructure has been setup in AWS you can setup Nightscout to your liking.
 1. Open the [AWS Console](https://console.aws.amazon.com) and go to the *Systems Manager* service.
 2. In the left-hand navigation select "*Parameter Store*".
