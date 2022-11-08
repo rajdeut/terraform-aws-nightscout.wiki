@@ -1,3 +1,5 @@
+### [Click here to watch a video of this step](https://youtu.be/cXdbYfG01jU?t=2218)
+
 Now that GitHub is connected we'll kick-off the process to obtain the nightscout code and put it on the server. We only need to do this once, in the future it will be automatic.
 1. Open the [AWS Console](https://console.aws.amazon.com) and go to the *CodePipeline* service.
 2. Click on "*Pipelines*" in the left-hand navigation
