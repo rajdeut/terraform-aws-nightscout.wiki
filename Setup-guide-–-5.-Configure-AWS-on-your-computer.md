@@ -1,3 +1,5 @@
+### [Click here to watch a video of this step](https://youtu.be/cXdbYfG01jU?t=1025)
+
 >If you're an experienced AWS and/or Terraform user you'll likely have AWS credentials & config files already on your system. If that's the case you can skip this step, however you'll need to modify the `providers.tf` file based on Terraform's AWS provider [documentation](https://registry.terraform.io/providers/hashicorp/aws/latest/docs).
 
 1. In the `config` folder, copy the file `aws-credentials.example` and rename it `aws-credentials`
