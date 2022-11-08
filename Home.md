@@ -4,4 +4,5 @@ It was created after Heroku removed their free plan and a need for reliable, cos
 
 ## Key documents
 - [Setup guide](https://github.com/rajdeut/terraform-aws-nightscout/wiki/Setup-guide)
+- [Video walkthrough of setup guide](https://youtu.be/cXdbYfG01jU)
 - [FAQ](https://github.com/rajdeut/terraform-aws-nightscout/wiki/FAQ)
